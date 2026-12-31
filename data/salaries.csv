@@ -1,20 +1,23 @@
 scope,slug,label,currency,open_roles,pay_bands,p10,p25,median_min,median_mid,median_max,p75,p90,min_low,max_high,vs_market_pct,url,updated_at
 overall,all,All Remote Marketing (USD),USD,701,224,,,133000,155000,170000,,,47000,403800,0,https://remotemarketer.com/salaries,2026-12-31
-region,europe,Europe,EUR,121,14,60000,73500,80662,88729,99793,103428,114400,37000,141120,,https://remotemarketer.com/salaries/europe,2026-12-31
+region,europe,Europe,EUR,121,17,47500,61000,70000,75000,94003,103428,114400,37000,141120,,https://remotemarketer.com/salaries/europe,2026-12-31
+region,europe,Europe,GBP,121,7,40000,81776,80000,92500,105000,98400,100931,40000,124750,,https://remotemarketer.com/salaries/europe,2026-12-31
+region,europe,Europe,PLN,121,1,168000,168000,156000,168000,180000,168000,168000,156000,180000,,https://remotemarketer.com/salaries/europe,2026-12-31
 region,europe,Europe,USD,121,4,60000,60000,70000,80000,90000,85000,85000,60000,90000,,https://remotemarketer.com/salaries/europe,2026-12-31
 region,europe,Europe,SEK,121,3,704532,704532,775444,852989,930533,852989,852989,640484,1054294,,https://remotemarketer.com/salaries/europe,2026-12-31
-region,europe,Europe,GBP,121,6,81776,87500,80400,95450,107553,98400,100931,70000,124750,,https://remotemarketer.com/salaries/europe,2026-12-31
 region,united-states,United States,USD,524,244,85000,116500,131350,154375,170000,187500,215000,47000,403800,,https://remotemarketer.com/salaries/united-states,2026-12-31
-region,canada,Canada,CAD,55,7,127500,133200,130000,140000,150000,145000,155000,118400,190000,,https://remotemarketer.com/salaries/canada,2026-12-31
-region,united-kingdom,United Kingdom,GBP,74,5,81776,87500,80000,92500,105000,100931,100931,70000,124750,,https://remotemarketer.com/salaries/united-kingdom,2026-12-31
+region,united-kingdom,United Kingdom,GBP,74,6,40000,81776,77171,90000,105000,92500,100931,40000,124750,,https://remotemarketer.com/salaries/united-kingdom,2026-12-31
 region,united-kingdom,United Kingdom,USD,74,1,75000,75000,60000,75000,90000,75000,75000,60000,90000,,https://remotemarketer.com/salaries/united-kingdom,2026-12-31
+region,canada,Canada,CAD,55,7,127500,133200,130000,140000,150000,145000,155000,118400,190000,,https://remotemarketer.com/salaries/canada,2026-12-31
+region,germany,Germany,EUR,53,7,48000,60000,70000,75000,80000,86170,106738,48000,131651,,https://remotemarketer.com/salaries/germany,2026-12-31
 region,spain,Spain,EUR,49,5,42000,73500,67238,73962,99586,91287,91287,37000,112830,,https://remotemarketer.com/salaries/spain,2026-12-31
 region,spain,Spain,GBP,49,1,98400,98400,80800,98400,116000,98400,98400,80800,116000,,https://remotemarketer.com/salaries/spain,2026-12-31
-region,germany,Germany,EUR,53,5,60000,75000,78336,86170,94003,106738,106738,55000,131651,,https://remotemarketer.com/salaries/germany,2026-12-31
+region,poland,Poland,PLN,47,1,168000,168000,156000,168000,180000,168000,168000,156000,180000,,https://remotemarketer.com/salaries/poland,2026-12-31
 region,poland,Poland,EUR,47,2,42000,42000,42000,57750,73500,42000,42000,37000,100000,,https://remotemarketer.com/salaries/poland,2026-12-31
 region,poland,Poland,USD,47,3,60000,60000,80000,85000,90000,85000,85000,60000,90000,,https://remotemarketer.com/salaries/poland,2026-12-31
 region,ireland,Ireland,EUR,40,3,92453,92453,104000,114400,124800,114400,114400,84048,141120,,https://remotemarketer.com/salaries/ireland,2026-12-31
 region,sweden,Sweden,SEK,36,3,704532,704532,775444,852989,930533,852989,852989,640484,1054294,,https://remotemarketer.com/salaries/sweden,2026-12-31
+region,france,France,EUR,38,1,47500,47500,41000,47500,54000,47500,47500,41000,54000,,https://remotemarketer.com/salaries/france,2026-12-31
 specialty,product-marketing,Product marketing,USD,103,50,,,161138,175502,200000,,,90000,290800,,https://remotemarketer.com/salaries/product-marketing,2026-12-31
 specialty,growth,Growth,USD,129,39,,,130000,150000,170000,,,65000,350000,,https://remotemarketer.com/salaries/growth,2026-12-31
 specialty,paid-media,Paid media,USD,77,25,,,100000,120000,136000,,,47000,403800,,https://remotemarketer.com/salaries/paid-media,2026-12-31
@@ -22,10 +25,10 @@ specialty,marketing,Marketing,USD,92,18,,,147500,177500,198000,,,69000,290800,,h
 specialty,brand,Brand,USD,27,15,,,150000,160000,190000,,,90000,266000,,https://remotemarketer.com/salaries/brand,2026-12-31
 specialty,marketing-operations,Marketing operations,USD,34,15,,,122000,133500,145000,,,71700,235000,,https://remotemarketer.com/salaries/marketing-operations,2026-12-31
 specialty,communications,Communications,USD,53,14,,,155000,169000,185000,,,79500,275000,,https://remotemarketer.com/salaries/communications,2026-12-31
-specialty,content,Content,USD,45,13,,,96200,110000,115000,,,50000,265000,,https://remotemarketer.com/salaries/content,2026-12-31
 specialty,social-media,Social media,USD,52,9,,,80000,85000,90000,,,55000,210000,,https://remotemarketer.com/salaries/social-media,2026-12-31
-specialty,lifecycle,Lifecycle,USD,25,10,,,120000,130000,140000,,,67500,231000,,https://remotemarketer.com/salaries/lifecycle,2026-12-31
+specialty,content,Content,USD,45,13,,,96200,110000,115000,,,50000,265000,,https://remotemarketer.com/salaries/content,2026-12-31
 specialty,field-marketing,Field marketing,USD,33,11,,,125040,140670,156300,,,75000,220000,,https://remotemarketer.com/salaries/field-marketing,2026-12-31
+specialty,lifecycle,Lifecycle,USD,25,10,,,120000,130000,140000,,,67500,231000,,https://remotemarketer.com/salaries/lifecycle,2026-12-31
 specialty,seo-and-ai-search,SEO & AI search,USD,28,4,,,100000,115000,130000,,,69800,175000,,https://remotemarketer.com/salaries/seo-and-ai-search,2026-12-31
 specialty,web-experience,Web experience,USD,3,1,,,100000,110000,120000,,,100000,120000,,https://remotemarketer.com/salaries/web-experience,2026-12-31
 seniority,entry-level,Entry level,USD,33,5,,,67500,71250,75000,,,,,,https://remotemarketer.com/jobs/level/entry-level,2026-12-31
@@ -35,7 +38,7 @@ seniority,lead,Lead,USD,75,31,,,157000,186500,214000,,,,,,https://remotemarketer
 seniority,director,Director,USD,89,35,,,160000,175000,190000,,,,,,https://remotemarketer.com/jobs/level/director,2026-12-31
 seniority,head-vp,Head / VP,USD,42,10,,,195000,214250,233500,,,,,,https://remotemarketer.com/jobs/level/head-vp,2026-12-31
 role,marketing-manager,Marketing Manager,USD,205,84,110000,124875,130925,153763,170750,181000,202500,74800,285600,-0.8,https://remotemarketer.com/salaries/marketing-manager,2026-12-31
-role,marketing-manager,Marketing Manager,eur,205,2,75000,75000,83517,90869,98221,75000,75000,70000,116441,,https://remotemarketer.com/salaries/marketing-manager,2026-12-31
+role,marketing-manager,Marketing Manager,eur,205,3,61000,61000,70000,75000,80000,75000,75000,52000,116441,,https://remotemarketer.com/salaries/marketing-manager,2026-12-31
 role,marketing-manager,Marketing Manager,gbp,205,3,87500,87500,80000,92500,105000,92500,92500,70000,110106,,https://remotemarketer.com/salaries/marketing-manager,2026-12-31
 role,marketing-manager,Marketing Manager,cad,205,2,127500,127500,129750,141250,152750,127500,127500,120000,170500,,https://remotemarketer.com/salaries/marketing-manager,2026-12-31
 role,product-marketing-manager,Product Marketing Manager,USD,104,56,133000,150000,154500,175502,205000,202500,220500,90000,290800,13.2,https://remotemarketer.com/salaries/product-marketing-manager,2026-12-31
@@ -52,12 +55,14 @@ role,senior-product-marketing-manager,Senior Product Marketing Manager,eur,62,2,
 role,senior-product-marketing-manager,Senior Product Marketing Manager,gbp,62,3,87500,87500,80000,92500,105000,92500,92500,70000,110106,,https://remotemarketer.com/salaries/senior-product-marketing-manager,2026-12-31
 role,paid-media-manager,Paid Media & Performance Marketing Manager,USD,65,22,73000,85000,98500,112800,125000,140000,165000,47000,276800,-27.2,https://remotemarketer.com/salaries/paid-media-manager,2026-12-31
 role,paid-media-manager,Paid Media & Performance Marketing Manager,gbp,65,1,98400,98400,80800,98400,116000,98400,98400,80800,116000,,https://remotemarketer.com/salaries/paid-media-manager,2026-12-31
+role,social-media-manager,Social Media & Influencer Marketing Manager,USD,59,14,62500,77500,80000,83750,90000,103500,144000,50000,210000,-46,https://remotemarketer.com/salaries/social-media-manager,2026-12-31
+role,social-media-manager,Social Media & Influencer Marketing Manager,eur,59,1,48000,48000,48000,48000,48000,48000,48000,48000,48000,,https://remotemarketer.com/salaries/social-media-manager,2026-12-31
+role,social-media-manager,Social Media & Influencer Marketing Manager,gbp,59,1,40000,40000,40000,40000,40000,40000,40000,40000,40000,,https://remotemarketer.com/salaries/social-media-manager,2026-12-31
+role,social-media-manager,Social Media & Influencer Marketing Manager,cad,59,2,133200,133200,118400,133200,148000,133200,133200,118400,148000,,https://remotemarketer.com/salaries/social-media-manager,2026-12-31
 role,marketing-operations-manager,Marketing Operations Manager,USD,28,16,87500,102500,124000,138725,152000,153750,160000,71700,200000,-10.5,https://remotemarketer.com/salaries/marketing-operations-manager,2026-12-31
 role,marketing-operations-manager,Marketing Operations Manager,eur,28,2,60000,60000,66668,73085,79502,60000,60000,55000,94003,,https://remotemarketer.com/salaries/marketing-operations-manager,2026-12-31
 role,marketing-operations-manager,Marketing Operations Manager,gbp,28,1,81776,81776,74342,81776,89210,81776,81776,74342,89210,,https://remotemarketer.com/salaries/marketing-operations-manager,2026-12-31
 role,demand-generation-manager,Demand Generation Manager,USD,46,17,100000,134000,129050,142500,165000,160775,192500,75000,225000,-8.1,https://remotemarketer.com/salaries/demand-generation-manager,2026-12-31
-role,social-media-manager,Social Media & Influencer Marketing Manager,USD,59,14,62500,77500,80000,83750,90000,103500,144000,50000,210000,-46,https://remotemarketer.com/salaries/social-media-manager,2026-12-31
-role,social-media-manager,Social Media & Influencer Marketing Manager,cad,59,2,133200,133200,118400,133200,148000,133200,133200,118400,148000,,https://remotemarketer.com/salaries/social-media-manager,2026-12-31
 role,content-marketing-manager,Content Marketing Manager,USD,44,15,70000,80000,105000,120000,120000,144000,200000,50000,265000,-22.6,https://remotemarketer.com/salaries/content-marketing-manager,2026-12-31
 role,growth-marketing-manager,Growth Marketing Manager,USD,37,12,121000,160000,155000,176000,200000,220500,220500,91000,403800,13.5,https://remotemarketer.com/salaries/growth-marketing-manager,2026-12-31
 role,growth-marketing-manager,Growth Marketing Manager,cad,37,2,145000,145000,134750,150000,165250,145000,145000,130000,170500,,https://remotemarketer.com/salaries/growth-marketing-manager,2026-12-31
@@ -65,6 +70,7 @@ role,communications-pr-manager,Communications & PR Manager,USD,49,13,112500,1665
 role,vp-head-of-marketing,VP & Head of Marketing,USD,47,11,182500,190000,200000,215000,237000,250400,280000,145000,350000,38.7,https://remotemarketer.com/salaries/vp-head-of-marketing,2026-12-31
 role,vp-head-of-marketing,VP & Head of Marketing,eur,47,1,70000,70000,70000,70000,70000,70000,70000,70000,70000,,https://remotemarketer.com/salaries/vp-head-of-marketing,2026-12-31
 role,field-marketing-manager,Field & Event Marketing Manager,USD,33,11,82500,94750,120000,132500,145000,155000,172500,75000,220000,-14.5,https://remotemarketer.com/salaries/field-marketing-manager,2026-12-31
+role,field-marketing-manager,Field & Event Marketing Manager,eur,33,1,61000,61000,52000,61000,70000,61000,61000,52000,70000,,https://remotemarketer.com/salaries/field-marketing-manager,2026-12-31
 role,lifecycle-marketing-manager,Lifecycle & CRM Marketing Manager,USD,23,9,71250,112500,120000,132500,145000,180000,201000,67500,231000,-14.5,https://remotemarketer.com/salaries/lifecycle-marketing-manager,2026-12-31
 role,lifecycle-marketing-manager,Lifecycle & CRM Marketing Manager,cad,23,1,127500,127500,120000,127500,135000,127500,127500,120000,135000,,https://remotemarketer.com/salaries/lifecycle-marketing-manager,2026-12-31
 role,performance-marketing-manager,Performance Marketing Manager,USD,22,7,77500,116500,115000,140000,180000,155025,192500,70000,276800,-9.7,https://remotemarketer.com/salaries/performance-marketing-manager,2026-12-31

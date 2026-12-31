@@ -53,11 +53,11 @@ Every record is aggregated directly from verified official employer Applicant Tr
 <!-- LIVE_STATS_START -->
 - **Last Updated:** `2026-12-31`
 - **Active Verified Openings:** **701** across **401** official employer ATS boards
-- **Disclosed Salary Bands:** **254** active (36% pay transparency rate) + 180-day verified historical pool
+- **Disclosed Salary Bands:** **259** active (37% pay transparency rate) + 180-day verified historical pool
 - **US / USD Overall Median Base Range:** **$133,000 – $170,000** (midpoint **$155,000/yr**, n = 224)
-- **Europe Native EUR Median Base Range:** **€80,662 – €99,793** (midpoint **€88,729/yr**, 121 live European roles)
-- **United Kingdom Native GBP Median:** **£80,000 – £105,000** (74 live roles)
-- **Germany Native EUR Median:** **€78,336 – €94,003** (53 live roles)
+- **Europe Native EUR Median Base Range:** **€70,000 – €94,003** (midpoint **€75,000/yr**, 121 live European roles)
+- **United Kingdom Native GBP Median:** **£77,171 – £105,000** (74 live roles)
+- **Germany Native EUR Median:** **€70,000 – €80,000** (53 live roles)
 ### Top-Paying Remote Marketing Titles (USD Median)
 | Job Title | Open Roles | Verified Bands | Median Base Range | Midpoint |
 | --- | ---: | ---: | --- | ---: |
