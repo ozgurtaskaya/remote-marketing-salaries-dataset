@@ -52,9 +52,9 @@ Every record is aggregated directly from verified official employer Applicant Tr
 
 <!-- LIVE_STATS_START -->
 - **Last Updated:** `2026-12-31`
-- **Active Verified Openings:** **706** across **404** official employer ATS boards
-- **Disclosed Salary Bands:** **257** active (36% pay transparency rate) + 180-day verified historical pool
-- **US / USD Overall Median Base Range:** **$134,000 – $170,000** (midpoint **$155,000/yr**, n = 225)
+- **Active Verified Openings:** **701** across **401** official employer ATS boards
+- **Disclosed Salary Bands:** **254** active (36% pay transparency rate) + 180-day verified historical pool
+- **US / USD Overall Median Base Range:** **$133,000 – $170,000** (midpoint **$155,000/yr**, n = 224)
 - **Europe Native EUR Median Base Range:** **€80,662 – €99,793** (midpoint **€88,729/yr**, 121 live European roles)
 - **United Kingdom Native GBP Median:** **£80,000 – £105,000** (74 live roles)
 - **Germany Native EUR Median:** **€78,336 – €94,003** (53 live roles)
@@ -62,24 +62,24 @@ Every record is aggregated directly from verified official employer Applicant Tr
 | Job Title | Open Roles | Verified Bands | Median Base Range | Midpoint |
 | --- | ---: | ---: | --- | ---: |
 | [undefined](https://remotemarketer.com/salaries/director-of-product-marketing) | 8 | 4 | $186,450 – $261,500 | $225,925 |
-| [undefined](https://remotemarketer.com/salaries/head-of-growth) | 13 | 5 | $185,000 – $256,000 | $220,500 |
-| [undefined](https://remotemarketer.com/salaries/vp-head-of-marketing) | 49 | 13 | $200,000 – $243,500 | $220,000 |
+| [undefined](https://remotemarketer.com/salaries/head-of-growth) | 12 | 5 | $185,000 – $256,000 | $220,500 |
+| [undefined](https://remotemarketer.com/salaries/vp-head-of-marketing) | 47 | 12 | $200,000 – $237,000 | $215,000 |
 | [undefined](https://remotemarketer.com/salaries/senior-product-marketing-manager) | 62 | 35 | $173,250 – $225,250 | $200,750 |
 | [undefined](https://remotemarketer.com/salaries/technical-marketing-manager) | 6 | 4 | $150,829 – $222,200 | $186,122 |
-| [undefined](https://remotemarketer.com/salaries/director-of-marketing) | 90 | 40 | $163,000 – $190,000 | $177,500 |
+| [undefined](https://remotemarketer.com/salaries/director-of-marketing) | 89 | 40 | $163,000 – $190,000 | $177,500 |
 | [undefined](https://remotemarketer.com/salaries/growth-marketing-manager) | 37 | 15 | $155,000 – $200,000 | $176,000 |
 | [undefined](https://remotemarketer.com/salaries/product-marketing-manager) | 104 | 60 | $154,500 – $205,000 | $175,502 |
 ### MarTech Stack Salary Premium Index (USD Median)
 | Platform / Tool | Active Roles | USD Bands | Median Midpoint | vs. Market Median |
 | --- | ---: | ---: | ---: | ---: |
-| [HubSpot](https://remotemarketer.com/tools/hubspot) | 32 | 13 | $155,000 | +0% |
-| [Figma](https://remotemarketer.com/tools/figma) | 7 | 4 | $155,000 | +0% |
-| [Marketo](https://remotemarketer.com/tools/marketo) | 10 | 3 | $155,000 | +0% |
-| [Salesforce](https://remotemarketer.com/tools/salesforce) | 42 | 18 | $142,835 | -7.8% |
-| [SQL](https://remotemarketer.com/tools/sql) | 6 | 4 | $131,963 | -14.9% |
-| [Google Ads](https://remotemarketer.com/tools/google-ads) | 12 | 7 | $115,000 | -25.8% |
-| [Google Analytics](https://remotemarketer.com/tools/google-analytics) | 29 | 7 | $86,200 | -44.4% |
-| [Microsoft Ads](https://remotemarketer.com/tools/microsoft-ads) | 3 | 3 | $85,000 | -45.2% |
+| [Snowflake](https://remotemarketer.com/tools/snowflake) | 5 | 3 | $155,400 | +0.3% |
+| [SQL](https://remotemarketer.com/tools/sql) | 16 | 8 | $152,588 | -1.6% |
+| [Gong](https://remotemarketer.com/tools/gong) | 3 | 3 | $151,425 | -2.3% |
+| [HubSpot](https://remotemarketer.com/tools/hubspot) | 80 | 35 | $150,000 | -3.2% |
+| [Marketo](https://remotemarketer.com/tools/marketo) | 35 | 12 | $150,000 | -3.2% |
+| [Salesforce](https://remotemarketer.com/tools/salesforce) | 84 | 35 | $145,000 | -6.5% |
+| [Figma](https://remotemarketer.com/tools/figma) | 14 | 8 | $140,000 | -9.7% |
+| [Pardot](https://remotemarketer.com/tools/pardot) | 11 | 6 | $127,815 | -17.5% |
 <!-- LIVE_STATS_END -->
 
 ## Files Included

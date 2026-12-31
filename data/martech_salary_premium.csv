@@ -1,9 +1,24 @@
 tool,slug,active_roles,total_tracked,usd_salary_bands,p25_usd,median_min_usd,median_mid_usd,median_max_usd,p75_usd,overall_median_mid_usd,delta_usd,delta_pct,top_employers,url,updated_at
-HubSpot,hubspot,32,34,13,145500,134600,155000,178000,165000,155000,0,0,Acquisition.com; Aeris Communications Inc.; AllVoices; Bluesight,https://remotemarketer.com/tools/hubspot,2026-12-31
-Figma,figma,7,7,4,102500,145000,155000,165000,157500,155000,0,0,Avalere Health; Chainguard; Front Row Group; Onebrief,https://remotemarketer.com/tools/figma,2026-12-31
-Marketo,marketo,10,11,3,145000,130000,155000,178000,155000,155000,0,0,Fictiv; LiveKit; Teleport,https://remotemarketer.com/tools/marketo,2026-12-31
-Salesforce,salesforce,42,43,18,112500,128000,142835,158150,155000,155000,-12165,-7.8,Fictiv; Aeris Communications Inc.; Backblaze External Website; Bluesight,https://remotemarketer.com/tools/salesforce,2026-12-31
-SQL,sql,6,6,4,71250,119800,131963,144125,151425,155000,-23037,-14.9,"Equip Health; Harbor Compliance; Kaseya Careers; PlanHub, Inc.",https://remotemarketer.com/tools/sql,2026-12-31
-Google Ads,google-ads,12,14,7,85000,110000,115000,120000,142500,155000,-40000,-25.8,DEPT®; Acquisition.com; Impiricus; Originhq,https://remotemarketer.com/tools/google-ads,2026-12-31
-Google Analytics,google-analytics,29,30,7,77500,80000,86200,102600,115000,155000,-68800,-44.4,Acquisition.com; Aya Healthcare Inc.; DealerOn; Fictiv,https://remotemarketer.com/tools/google-analytics,2026-12-31
-Microsoft Ads,microsoft-ads,3,3,3,70050,80000,85000,90000,85000,155000,-70000,-45.2,DEPT®; Terra; Zeta Global,https://remotemarketer.com/tools/microsoft-ads,2026-12-31
+Snowflake,snowflake,5,5,3,145500,142800,155400,168000,155400,155000,400,0.3,Engine; Hex; Kaseya,https://remotemarketer.com/tools/snowflake,2026-12-31
+SQL,sql,16,16,8,112500,137300,152588,167750,155400,155000,-2412,-1.6,Chainguard; Engine; Equip Health; Harbor Compliance,https://remotemarketer.com/tools/sql,2026-12-31
+Gong,gong,3,3,3,150500,134600,151425,168250,151425,155000,-3575,-2.3,AllVoices; AlphaSense; Harbor Compliance,https://remotemarketer.com/tools/gong,2026-12-31
+HubSpot,hubspot,80,84,35,130000,130000,150000,167500,160000,155000,-5000,-3.2,"DataGrail; LiveKit; Supplier.io; AbsenceSoft, LLC",https://remotemarketer.com/tools/hubspot,2026-12-31
+Marketo,marketo,35,37,12,127500,128000,150000,164000,156000,155000,-5000,-3.2,"Fictiv; AbsenceSoft, LLC; Algolia; AlphaSense",https://remotemarketer.com/tools/marketo,2026-12-31
+Salesforce,salesforce,84,88,35,110000,130000,145000,160000,160000,155000,-10000,-6.5,"Fictiv; AbsenceSoft, LLC; Aeris Communications Inc.; Algolia",https://remotemarketer.com/tools/salesforce,2026-12-31
+Figma,figma,14,15,8,110500,116500,140000,156000,152500,155000,-15000,-9.7,Avalere Health; Chainguard; Engine; Front Row Group,https://remotemarketer.com/tools/figma,2026-12-31
+Pardot,pardot,11,12,6,110000,116947,127815,138683,128130,155000,-27185,-17.5,"AbsenceSoft, LLC; DEPT; Pivotal Health; Quavo",https://remotemarketer.com/tools/pardot,2026-12-31
+Looker,looker,9,10,4,85000,110000,124250,137500,133500,155000,-30750,-19.8,Omniscient; Optery; Slang AI; Terra,https://remotemarketer.com/tools/looker,2026-12-31
+Google Ads,google-ads,28,30,10,85000,105000,122500,130000,140000,155000,-32500,-21,DEPT; Zeta Global; Acquisition.com; Aya Healthcare Inc.,https://remotemarketer.com/tools/google-ads,2026-12-31
+6sense,6sense,17,17,6,82500,103000,121500,138150,138000,155000,-33500,-21.6,Algolia; AlphaSense; Delinea; Gainsight,https://remotemarketer.com/tools/6sense,2026-12-31
+Adobe Analytics,adobe-analytics,2,4,3,115000,100000,120000,140000,120000,155000,-35000,-22.6,Terra; Omniscient,https://remotemarketer.com/tools/adobe-analytics,2026-12-31
+Braze,braze,12,13,5,112500,100000,115500,140000,120000,155000,-39500,-25.5,"Equip Health; Kindred; Olo; PlanHub, Inc.",https://remotemarketer.com/tools/braze,2026-12-31
+Amplitude,amplitude,6,6,3,85000,91000,115500,140000,115500,155000,-39500,-25.5,Kaseya; Olo; Optery,https://remotemarketer.com/tools/amplitude,2026-12-31
+Iterable,iterable,9,9,4,110000,102500,114000,130000,115500,155000,-41000,-26.5,"Impiricus; Olo; PlanHub, Inc.; ReUp Education",https://remotemarketer.com/tools/iterable,2026-12-31
+Google Analytics,google-analytics,52,54,12,77500,100000,112500,125000,135000,155000,-42500,-27.4,Acquisition.com; Aya Healthcare Inc.; DealerOn; Fictiv,https://remotemarketer.com/tools/google-analytics,2026-12-31
+Demandbase,demandbase,9,9,5,82500,90000,110000,130000,138000,155000,-45000,-29,AlphaSense; Delinea; Inductive Automation; Panopto,https://remotemarketer.com/tools/demandbase,2026-12-31
+Asana,asana,16,16,7,82375,96200,108763,120000,112500,155000,-46237,-29.8,Chainguard; DEPT; Engine; Hinge Health,https://remotemarketer.com/tools/asana,2026-12-31
+Meta Ads,meta-ads,16,16,4,72500,88100,96550,105000,108100,155000,-58450,-37.7,DEPT; Aya Healthcare Inc.; Impiricus,https://remotemarketer.com/tools/meta-ads,2026-12-31
+Microsoft Ads,microsoft-ads,6,6,3,70050,80000,85000,90000,85000,155000,-70000,-45.2,DEPT; Terra; Zeta Global,https://remotemarketer.com/tools/microsoft-ads,2026-12-31
+Sprout Social,sprout-social,5,5,3,80000,80000,85000,90000,85000,155000,-70000,-45.2,More Perfect Union; Nutrafol; unybrands,https://remotemarketer.com/tools/sprout-social,2026-12-31
+Canva,canva,14,15,8,77500,80000,84750,95000,110500,155000,-70250,-45.3,"AllVoices; Ethos Life; Hatch; Liftoff Campaigns, LLC",https://remotemarketer.com/tools/canva,2026-12-31
+CapCut,capcut,9,10,4,62500,72500,78750,85000,80000,155000,-76250,-49.2,"Liftoff Campaigns, LLC; More Perfect Union; Tradeify; unybrands",https://remotemarketer.com/tools/capcut,2026-12-31
