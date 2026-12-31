@@ -1,0 +1,37 @@
+name: Weekly Dataset Snapshot Refresh
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Pull latest live ATS salary & MarTech snapshots
+        run: node scripts/refresh.mjs
+
+      - name: Commit updated snapshots if changed
+        run: |
+          git config user.name "remotemarketer-bot"
+          git config user.email "hello@remotemarketer.com"
+          git add data/ README.md
+          if ! git diff --cached --quiet; then
+            DATE=$(date -u +%Y-%m-%d)
+            git commit -m "chore(data): refresh live ATS salary & MarTech benchmarks ($DATE)"
+            git push
+          else
+            echo "No dataset changes to commit."
+          fi

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or software, please cite RemoteMarketer as below."
+title: "Remote Marketing Salaries & MarTech Pay Premium Dataset"
+version: "2026.12"
+date-released: "2026-12-31"
+url: "https://remotemarketer.com/salaries"
+repository-code: "https://github.com/ozgurtaskaya/remote-marketing-salaries-dataset"
+license: CC-BY-4.0
+authors:
+  - name: "RemoteMarketer"
+    website: "https://remotemarketer.com"
+keywords:
+  - remote marketing salaries
+  - european remote salaries
+  - martech salary premium
+  - ats compensation benchmarks
+  - labor market open data

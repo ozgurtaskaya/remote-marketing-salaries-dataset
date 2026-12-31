@@ -1,0 +1,185 @@
+{
+  "updatedAt": "2026-12-31",
+  "source": "RemoteMarketer",
+  "url": "https://remotemarketer.com/tools/salary-premium",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "RemoteMarketer MarTech Stack Salary Premium Index (https://remotemarketer.com/tools/salary-premium)",
+  "overallMedianMidUsd": 155000,
+  "totalToolSalaryPostings": 47,
+  "tools": [
+    {
+      "name": "HubSpot",
+      "slug": "hubspot",
+      "path": "/tools/hubspot",
+      "activeRoles": 32,
+      "totalTracked": 34,
+      "usdCount": 13,
+      "p25": 145500,
+      "medianMin": 134600,
+      "medianMid": 155000,
+      "medianMax": 178000,
+      "p75": 165000,
+      "deltaUsd": 0,
+      "deltaPct": 0,
+      "topEmployers": [
+        "Acquisition.com",
+        "Aeris Communications Inc.",
+        "AllVoices",
+        "Bluesight"
+      ],
+      "url": "https://remotemarketer.com/tools/hubspot"
+    },
+    {
+      "name": "Figma",
+      "slug": "figma",
+      "path": "/tools/figma",
+      "activeRoles": 7,
+      "totalTracked": 7,
+      "usdCount": 4,
+      "p25": 102500,
+      "medianMin": 145000,
+      "medianMid": 155000,
+      "medianMax": 165000,
+      "p75": 157500,
+      "deltaUsd": 0,
+      "deltaPct": 0,
+      "topEmployers": [
+        "Avalere Health",
+        "Chainguard",
+        "Front Row Group",
+        "Onebrief"
+      ],
+      "url": "https://remotemarketer.com/tools/figma"
+    },
+    {
+      "name": "Marketo",
+      "slug": "marketo",
+      "path": "/tools/marketo",
+      "activeRoles": 10,
+      "totalTracked": 11,
+      "usdCount": 3,
+      "p25": 145000,
+      "medianMin": 130000,
+      "medianMid": 155000,
+      "medianMax": 178000,
+      "p75": 155000,
+      "deltaUsd": 0,
+      "deltaPct": 0,
+      "topEmployers": [
+        "Fictiv",
+        "LiveKit",
+        "Teleport"
+      ],
+      "url": "https://remotemarketer.com/tools/marketo"
+    },
+    {
+      "name": "Salesforce",
+      "slug": "salesforce",
+      "path": "/tools/salesforce",
+      "activeRoles": 42,
+      "totalTracked": 43,
+      "usdCount": 18,
+      "p25": 112500,
+      "medianMin": 128000,
+      "medianMid": 142835,
+      "medianMax": 158150,
+      "p75": 155000,
+      "deltaUsd": -12165,
+      "deltaPct": -7.8,
+      "topEmployers": [
+        "Fictiv",
+        "Aeris Communications Inc.",
+        "Backblaze External Website",
+        "Bluesight"
+      ],
+      "url": "https://remotemarketer.com/tools/salesforce"
+    },
+    {
+      "name": "SQL",
+      "slug": "sql",
+      "path": "/tools/sql",
+      "activeRoles": 6,
+      "totalTracked": 6,
+      "usdCount": 4,
+      "p25": 71250,
+      "medianMin": 119800,
+      "medianMid": 131963,
+      "medianMax": 144125,
+      "p75": 151425,
+      "deltaUsd": -23037,
+      "deltaPct": -14.9,
+      "topEmployers": [
+        "Equip Health",
+        "Harbor Compliance",
+        "Kaseya Careers",
+        "PlanHub, Inc."
+      ],
+      "url": "https://remotemarketer.com/tools/sql"
+    },
+    {
+      "name": "Google Ads",
+      "slug": "google-ads",
+      "path": "/tools/google-ads",
+      "activeRoles": 12,
+      "totalTracked": 14,
+      "usdCount": 7,
+      "p25": 85000,
+      "medianMin": 110000,
+      "medianMid": 115000,
+      "medianMax": 120000,
+      "p75": 142500,
+      "deltaUsd": -40000,
+      "deltaPct": -25.8,
+      "topEmployers": [
+        "DEPT®",
+        "Acquisition.com",
+        "Impiricus",
+        "Originhq"
+      ],
+      "url": "https://remotemarketer.com/tools/google-ads"
+    },
+    {
+      "name": "Google Analytics",
+      "slug": "google-analytics",
+      "path": "/tools/google-analytics",
+      "activeRoles": 29,
+      "totalTracked": 30,
+      "usdCount": 7,
+      "p25": 77500,
+      "medianMin": 80000,
+      "medianMid": 86200,
+      "medianMax": 102600,
+      "p75": 115000,
+      "deltaUsd": -68800,
+      "deltaPct": -44.4,
+      "topEmployers": [
+        "Acquisition.com",
+        "Aya Healthcare Inc.",
+        "DealerOn",
+        "Fictiv"
+      ],
+      "url": "https://remotemarketer.com/tools/google-analytics"
+    },
+    {
+      "name": "Microsoft Ads",
+      "slug": "microsoft-ads",
+      "path": "/tools/microsoft-ads",
+      "activeRoles": 3,
+      "totalTracked": 3,
+      "usdCount": 3,
+      "p25": 70050,
+      "medianMin": 80000,
+      "medianMid": 85000,
+      "medianMax": 90000,
+      "p75": 85000,
+      "deltaUsd": -70000,
+      "deltaPct": -45.2,
+      "topEmployers": [
+        "DEPT®",
+        "Terra",
+        "Zeta Global"
+      ],
+      "url": "https://remotemarketer.com/tools/microsoft-ads"
+    }
+  ]
+}

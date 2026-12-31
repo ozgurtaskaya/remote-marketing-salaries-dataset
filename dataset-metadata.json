@@ -1,0 +1,36 @@
+{
+  "title": "Remote Marketing Salaries & MarTech Pay Premium (ATS Data)",
+  "id": "ozgurtaskaya/remote-marketing-salaries-martech-pay-premium",
+  "subtitle": "Weekly verified US & European remote marketing salary bands and MarTech pay premiums from official ATS feeds",
+  "description": "Employer-verified remote marketing base salary benchmarks in native currencies (USD, EUR, GBP, CAD, SEK) plus MarTech stack salary premiums and monthly Remote Marketing Hiring Index snapshots. Sourced directly from official employer ATS feeds (Greenhouse, Ashby, Lever, Workable, Recruitee, SmartRecruiters, Personio, Teamtailor, Rippling, Pinpoint) by RemoteMarketer (https://remotemarketer.com/salaries). Licensed under CC BY 4.0.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "marketing",
+    "salaries",
+    "remote work",
+    "compensation",
+    "europe",
+    "jobs",
+    "martech",
+    "business"
+  ],
+  "resources": [
+    {
+      "path": "data/salaries.csv",
+      "description": "Native-currency remote marketing salary benchmarks across regions, countries, 40+ job titles, specialties, and seniority levels"
+    },
+    {
+      "path": "data/martech_salary_premium.csv",
+      "description": "USD remote marketing salary medians and market-median deltas by MarTech tool"
+    },
+    {
+      "path": "data/hiring_index_2026_12.csv",
+      "description": "December 2026 Remote Marketing Hiring Index breakdown by specialty, seniority, country, and tool"
+    }
+  ]
+}

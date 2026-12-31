@@ -1,0 +1,9 @@
+tool,slug,active_roles,total_tracked,usd_salary_bands,p25_usd,median_min_usd,median_mid_usd,median_max_usd,p75_usd,overall_median_mid_usd,delta_usd,delta_pct,top_employers,url,updated_at
+HubSpot,hubspot,32,34,13,145500,134600,155000,178000,165000,155000,0,0,Acquisition.com; Aeris Communications Inc.; AllVoices; Bluesight,https://remotemarketer.com/tools/hubspot,2026-12-31
+Figma,figma,7,7,4,102500,145000,155000,165000,157500,155000,0,0,Avalere Health; Chainguard; Front Row Group; Onebrief,https://remotemarketer.com/tools/figma,2026-12-31
+Marketo,marketo,10,11,3,145000,130000,155000,178000,155000,155000,0,0,Fictiv; LiveKit; Teleport,https://remotemarketer.com/tools/marketo,2026-12-31
+Salesforce,salesforce,42,43,18,112500,128000,142835,158150,155000,155000,-12165,-7.8,Fictiv; Aeris Communications Inc.; Backblaze External Website; Bluesight,https://remotemarketer.com/tools/salesforce,2026-12-31
+SQL,sql,6,6,4,71250,119800,131963,144125,151425,155000,-23037,-14.9,"Equip Health; Harbor Compliance; Kaseya Careers; PlanHub, Inc.",https://remotemarketer.com/tools/sql,2026-12-31
+Google Ads,google-ads,12,14,7,85000,110000,115000,120000,142500,155000,-40000,-25.8,DEPT®; Acquisition.com; Impiricus; Originhq,https://remotemarketer.com/tools/google-ads,2026-12-31
+Google Analytics,google-analytics,29,30,7,77500,80000,86200,102600,115000,155000,-68800,-44.4,Acquisition.com; Aya Healthcare Inc.; DealerOn; Fictiv,https://remotemarketer.com/tools/google-analytics,2026-12-31
+Microsoft Ads,microsoft-ads,3,3,3,70050,80000,85000,90000,85000,155000,-70000,-45.2,DEPT®; Terra; Zeta Global,https://remotemarketer.com/tools/microsoft-ads,2026-12-31

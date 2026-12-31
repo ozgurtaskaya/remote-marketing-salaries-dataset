@@ -1,0 +1,55 @@
+{
+  "profile": "tabular-data-package",
+  "name": "remote-marketing-salaries-dataset",
+  "title": "Remote Marketing Salaries & MarTech Pay Premium Dataset",
+  "description": "Employer-verified remote marketing base salary benchmarks across regions (US, Europe, UK, Germany, Spain, Poland, Canada), 40+ marketing job titles, specialties, seniority levels, and MarTech stack salary premiums from official ATS feeds.",
+  "homepage": "https://remotemarketer.com/salaries",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RemoteMarketer Live Salary Benchmarks API",
+      "path": "https://remotemarketer.com/api/salaries"
+    },
+    {
+      "title": "RemoteMarketer MarTech Salary Premium API",
+      "path": "https://remotemarketer.com/api/tools/salary-premium"
+    },
+    {
+      "title": "RemoteMarketer Monthly Hiring Index API",
+      "path": "https://remotemarketer.com/api/reports"
+    }
+  ],
+  "resources": [
+    {
+      "name": "salaries",
+      "path": "data/salaries.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Aggregated native-currency remote marketing base salary percentiles by region, job title, specialty, and seniority."
+    },
+    {
+      "name": "martech_salary_premium",
+      "path": "data/martech_salary_premium.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Employer-disclosed USD base salary medians and premium deltas by marketing tool."
+    },
+    {
+      "name": "hiring_index_2026_12",
+      "path": "data/hiring_index_2026_12.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Monthly Remote Marketing Hiring Index breakdown for December 2026."
+    }
+  ]
+}
