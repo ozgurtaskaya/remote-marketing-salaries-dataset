@@ -1985,5 +1985,213 @@
         }
       }
     }
-  ]
+  ],
+  "geoPricing": {
+    "pairs": [
+      {
+        "company": "Grafana Labs",
+        "companyPath": "/companies/grafana-labs",
+        "title": "Senior Product Marketing Manager",
+        "active": true,
+        "markets": [
+          {
+            "country": "United States",
+            "currency": "USD",
+            "min": 162275,
+            "max": 194730,
+            "mid": 178503
+          },
+          {
+            "country": "Ireland",
+            "currency": "EUR",
+            "min": 104000,
+            "max": 124800,
+            "mid": 114400
+          },
+          {
+            "country": "Germany",
+            "currency": "EUR",
+            "min": 97034,
+            "max": 116441,
+            "mid": 106738
+          },
+          {
+            "country": "United Kingdom",
+            "currency": "GBP",
+            "min": 91755,
+            "max": 110106,
+            "mid": 100931
+          },
+          {
+            "country": "Spain",
+            "currency": "EUR",
+            "min": 82988,
+            "max": 99586,
+            "mid": 91287
+          },
+          {
+            "country": "Sweden",
+            "currency": "SEK",
+            "min": 775444,
+            "max": 930533,
+            "mid": 852989
+          }
+        ]
+      },
+      {
+        "company": "Grafana Labs",
+        "companyPath": "/companies/grafana-labs",
+        "title": "Product Marketing Operations Manager",
+        "active": true,
+        "markets": [
+          {
+            "country": "Ireland",
+            "currency": "EUR",
+            "min": 84048,
+            "max": 100858,
+            "mid": 92453
+          },
+          {
+            "country": "Germany",
+            "currency": "EUR",
+            "min": 78336,
+            "max": 94003,
+            "mid": 86170
+          },
+          {
+            "country": "United Kingdom",
+            "currency": "GBP",
+            "min": 74342,
+            "max": 89210,
+            "mid": 81776
+          },
+          {
+            "country": "Spain",
+            "currency": "EUR",
+            "min": 67238,
+            "max": 80686,
+            "mid": 73962
+          },
+          {
+            "country": "Sweden",
+            "currency": "SEK",
+            "min": 640484,
+            "max": 768580,
+            "mid": 704532
+          }
+        ]
+      },
+      {
+        "company": "Mozilla",
+        "companyPath": "/companies/mozilla",
+        "title": "Field Marketing Manager, Firefox Enterprise",
+        "active": true,
+        "markets": [
+          {
+            "country": "Germany",
+            "currency": "EUR",
+            "min": 52000,
+            "max": 70000,
+            "mid": 61000
+          },
+          {
+            "country": "France",
+            "currency": "EUR",
+            "min": 41000,
+            "max": 54000,
+            "mid": 47500
+          }
+        ]
+      },
+      {
+        "company": "Grafana Labs",
+        "companyPath": "/companies/grafana-labs",
+        "title": "Principal Technical Marketing Engineer",
+        "active": false,
+        "markets": [
+          {
+            "country": "United States",
+            "currency": "USD",
+            "min": 183858,
+            "max": 220630,
+            "mid": 202244
+          },
+          {
+            "country": "Ireland",
+            "currency": "EUR",
+            "min": 117600,
+            "max": 141120,
+            "mid": 129360
+          },
+          {
+            "country": "Germany",
+            "currency": "EUR",
+            "min": 109709,
+            "max": 131651,
+            "mid": 120680
+          },
+          {
+            "country": "United Kingdom",
+            "currency": "GBP",
+            "min": 103958,
+            "max": 124750,
+            "mid": 114354
+          },
+          {
+            "country": "Spain",
+            "currency": "EUR",
+            "min": 94025,
+            "max": 112830,
+            "mid": 103428
+          },
+          {
+            "country": "Sweden",
+            "currency": "SEK",
+            "min": 878578,
+            "max": 1054294,
+            "mid": 966436
+          }
+        ]
+      },
+      {
+        "company": "Versapay",
+        "companyPath": "/companies/versapay",
+        "title": "Partner Marketing Programs Manager",
+        "active": false,
+        "markets": [
+          {
+            "country": "United States",
+            "currency": "USD",
+            "min": 120000,
+            "max": 140000,
+            "mid": 130000
+          },
+          {
+            "country": "Canada",
+            "currency": "CAD",
+            "min": 130000,
+            "max": 150000,
+            "mid": 140000
+          }
+        ]
+      }
+    ],
+    "eurMultipliers": [
+      {
+        "country": "Ireland",
+        "vsGermanyPct": 107.2,
+        "samples": 3
+      },
+      {
+        "country": "Spain",
+        "vsGermanyPct": 85.7,
+        "samples": 3
+      },
+      {
+        "country": "France",
+        "vsGermanyPct": 77.9,
+        "samples": 1
+      }
+    ]
+  }
 }

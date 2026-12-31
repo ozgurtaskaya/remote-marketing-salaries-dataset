@@ -72,14 +72,14 @@ Every record is aggregated directly from verified official employer Applicant Tr
 ### MarTech Stack Salary Premium Index (USD Median)
 | Platform / Tool | Active Roles | USD Bands | Median Midpoint | vs. Market Median |
 | --- | ---: | ---: | ---: | ---: |
-| [Snowflake](https://remotemarketer.com/tools/snowflake) | 5 | 3 | $155,400 | +0.3% |
-| [SQL](https://remotemarketer.com/tools/sql) | 16 | 8 | $152,588 | -1.6% |
-| [Gong](https://remotemarketer.com/tools/gong) | 3 | 3 | $151,425 | -2.3% |
-| [HubSpot](https://remotemarketer.com/tools/hubspot) | 80 | 35 | $150,000 | -3.2% |
-| [Marketo](https://remotemarketer.com/tools/marketo) | 35 | 12 | $150,000 | -3.2% |
-| [Salesforce](https://remotemarketer.com/tools/salesforce) | 84 | 35 | $145,000 | -6.5% |
-| [Figma](https://remotemarketer.com/tools/figma) | 14 | 8 | $140,000 | -9.7% |
-| [Pardot](https://remotemarketer.com/tools/pardot) | 11 | 6 | $127,815 | -17.5% |
+| [Snowflake](https://remotemarketer.com/tools/snowflake) | 5 | 3 | $155,400 | +16.8% |
+| [SQL](https://remotemarketer.com/tools/sql) | 16 | 8 | $152,588 | +14.7% |
+| [Gong](https://remotemarketer.com/tools/gong) | 3 | 3 | $151,425 | +13.9% |
+| [HubSpot](https://remotemarketer.com/tools/hubspot) | 80 | 35 | $150,000 | +12.8% |
+| [Marketo](https://remotemarketer.com/tools/marketo) | 35 | 12 | $150,000 | +12.8% |
+| [Salesforce](https://remotemarketer.com/tools/salesforce) | 84 | 35 | $145,000 | +9% |
+| [Figma](https://remotemarketer.com/tools/figma) | 14 | 8 | $140,000 | +5.3% |
+| [Pardot](https://remotemarketer.com/tools/pardot) | 11 | 6 | $127,815 | -3.9% |
 <!-- LIVE_STATS_END -->
 
 ## Files Included
