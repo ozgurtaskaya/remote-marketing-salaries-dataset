@@ -1,0 +1,81 @@
+month,section,segment,openings,share_pct,pay_disclosed,pay_pct,usd_samples,median_min_usd,median_mid_usd,median_max_usd,min_low_usd,max_high_usd,employers
+2027-01,overall,All Remote Marketing,701,100,259,37,224,133000,155000,170000,47000,403800,401
+2027-01,specialty,Product marketing,103,14.7,56,54.4,50,161138,175502,200000,90000,290800,
+2027-01,specialty,Growth,129,18.4,46,35.7,39,130000,150000,170000,65000,350000,
+2027-01,specialty,Paid media,77,11,27,35.1,25,100000,120000,136000,47000,403800,
+2027-01,specialty,Marketing,92,13.1,22,23.9,18,147500,177500,198000,69000,290800,
+2027-01,specialty,Brand,27,3.9,18,66.7,15,150000,160000,190000,90000,266000,
+2027-01,specialty,Marketing operations,34,4.9,17,50,15,122000,133500,145000,71700,235000,
+2027-01,specialty,Communications,53,7.6,15,28.3,14,155000,169000,185000,79500,275000,
+2027-01,specialty,Social media,52,7.4,15,28.8,9,80000,85000,90000,55000,210000,
+2027-01,specialty,Content,45,6.4,15,33.3,13,96200,110000,115000,50000,265000,
+2027-01,specialty,Field marketing,33,4.7,12,36.4,11,125040,140670,156300,75000,220000,
+2027-01,specialty,Lifecycle,25,3.6,12,48,10,120000,130000,140000,67500,231000,
+2027-01,specialty,SEO & AI search,28,4,4,14.3,4,100000,115000,130000,69800,175000,
+2027-01,specialty,Web experience,3,0.4,2,66.7,1,100000,110000,120000,100000,120000,
+2027-01,seniority,Entry level,33,4.7,8,24.2,5,67500,71250,75000,,,
+2027-01,seniority,Mid-level,231,33,86,37.2,69,100000,115500,130000,,,
+2027-01,seniority,Senior,177,25.2,68,38.4,61,134600,151425,168250,,,
+2027-01,seniority,Lead,75,10.7,35,46.7,31,157000,186500,214000,,,
+2027-01,seniority,Director,89,12.7,37,41.6,35,160000,175000,190000,,,
+2027-01,seniority,Head / VP,42,6,11,26.2,10,195000,214250,233500,,,
+2027-01,country,United States,524,74.8,,,,,,,,,310
+2027-01,country,United Kingdom,74,10.6,,,,,,,,,51
+2027-01,country,Canada,55,7.8,,,,,,,,,33
+2027-01,country,Germany,53,7.6,,,,,,,,,40
+2027-01,country,Spain,49,7,,,,,,,,,36
+2027-01,country,Poland,47,6.7,,,,,,,,,33
+2027-01,country,Ireland,40,5.7,,,,,,,,,29
+2027-01,country,Lithuania,40,5.7,,,,,,,,,28
+2027-01,country,Netherlands,40,5.7,,,,,,,,,29
+2027-01,country,Portugal,40,5.7,,,,,,,,,29
+2027-01,country,Belgium,38,5.4,,,,,,,,,28
+2027-01,country,France,38,5.4,,,,,,,,,29
+2027-01,country,Cyprus,37,5.3,,,,,,,,,27
+2027-01,country,Denmark,37,5.3,,,,,,,,,26
+2027-01,country,Estonia,37,5.3,,,,,,,,,27
+2027-01,country,Slovenia,37,5.3,,,,,,,,,27
+2027-01,country,Austria,36,5.1,,,,,,,,,26
+2027-01,country,Bulgaria,36,5.1,,,,,,,,,26
+2027-01,country,Czechia,36,5.1,,,,,,,,,26
+2027-01,country,Finland,36,5.1,,,,,,,,,26
+2027-01,tool,Salesforce,40,5.7,17,,,,,,,,39
+2027-01,tool,HubSpot,32,4.6,12,,,,,,,,32
+2027-01,tool,Google Analytics,29,4.1,8,,,,,,,,18
+2027-01,tool,Google Ads,12,1.7,5,,,,,,,,11
+2027-01,tool,Marketo,10,1.4,2,,,,,,,,10
+2027-01,tool,Meta Ads,8,1.1,2,,,,,,,,8
+2027-01,tool,Braze,7,1,4,,,,,,,,6
+2027-01,tool,Figma,7,1,4,,,,,,,,7
+2027-01,tool,Photoshop,6,0.9,1,,,,,,,,6
+2027-01,tool,SQL,6,0.9,4,,,,,,,,6
+2027-01,tool,Google Search Console,5,0.7,2,,,,,,,,4
+2027-01,tool,Screaming Frog,5,0.7,1,,,,,,,,4
+2027-01,tool,6sense,4,0.6,0,,,,,,,,4
+2027-01,tool,Ahrefs,4,0.6,0,,,,,,,,3
+2027-01,tool,Illustrator,4,0.6,1,,,,,,,,4
+2027-01,tool,InDesign,4,0.6,1,,,,,,,,4
+2027-01,tool,Pardot,4,0.6,2,,,,,,,,4
+2027-01,tool,Semrush,4,0.6,0,,,,,,,,3
+2027-01,tool,After Effects,3,0.4,0,,,,,,,,3
+2027-01,tool,Canva,3,0.4,1,,,,,,,,3
+2027-01,employer,Power Digital,26,,0,,,,,,,,1
+2027-01,employer,Stripe,11,,0,,,,,,,,1
+2027-01,employer,DEPT,9,,9,,,,,,,,1
+2027-01,employer,Qualtrics,9,,9,,,,,,,,1
+2027-01,employer,Precision AQ,9,,0,,,,,,,,1
+2027-01,employer,Precision Medicine Group,9,,0,,,,,,,,1
+2027-01,employer,Avalere Health,8,,8,,,,,,,,1
+2027-01,employer,Engine,8,,8,,,,,,,,1
+2027-01,employer,Kyra,8,,0,,,,,,,,1
+2027-01,employer,Motive,8,,0,,,,,,,,1
+2027-01,employer,1Password,7,,7,,,,,,,,1
+2027-01,employer,"Praxis Precision Medicines, Inc.",7,,7,,,,,,,,1
+2027-01,employer,Go Fish Digital,7,,0,,,,,,,,1
+2027-01,employer,Life360,7,,0,,,,,,,,1
+2027-01,employer,AlphaSense,5,,5,,,,,,,,1
+2027-01,employer,Ethos Life,5,,5,,,,,,,,1
+2027-01,employer,Chainguard,5,,4,,,,,,,,1
+2027-01,employer,Directive,5,,1,,,,,,,,1
+2027-01,employer,Mozilla,5,,1,,,,,,,,1
+2027-01,employer,Reedsy,5,,3,,,,,,,,1

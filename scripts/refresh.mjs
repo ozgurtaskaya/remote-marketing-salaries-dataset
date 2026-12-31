@@ -59,7 +59,7 @@ async function main() {
     .slice(0, 8)
     .map(
       (r) =>
-        `| [${r.shortName}](${r.url}) | ${r.roleCount} | ${r.totalSalarySamples} | ${fmtUsd(r.medianMin)} – ${fmtUsd(r.medianMax)} | ${fmtUsd(r.medianMid)} |`,
+        `| [${r.title || r.shortName}](${r.url}) | ${r.roleCount} | ${r.totalSalarySamples} | ${fmtUsd(r.medianMin)} – ${fmtUsd(r.medianMax)} | ${fmtUsd(r.medianMid)} |`,
     )
     .join('\n')
 
@@ -95,7 +95,7 @@ async function main() {
     '',
     '### MarTech Stack Salary Premium Index (USD Median)',
     '',
-    '| Platform / Tool | Active Roles | USD Bands | Median Midpoint | vs. Market Median |',
+    '| Platform / Tool | Active Roles | USD Bands | Median Midpoint | vs. Hands-on Baseline |',
     '| --- | ---: | ---: | ---: | ---: |',
     topTools,
     `<!-- LIVE_STATS_END -->`,

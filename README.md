@@ -34,7 +34,7 @@ configs:
   - config_name: hiring_index
     data_files:
       - split: train
-        path: data/hiring_index_2026_12.csv
+        path: data/hiring_index_2027_01.csv
 ---
 
 # Remote Marketing Salaries & MarTech Pay Premium Dataset (CC BY 4.0)
@@ -46,7 +46,7 @@ configs:
 
 An open, weekly-refreshed dataset of **employer-verified remote marketing base salary benchmarks**, **US vs. European native-currency pay bands (`USD`, `EUR`, `GBP`, `CAD`, `SEK`)**, **MarTech stack salary premiums**, and **monthly Remote Marketing Hiring Index** snapshots published by **[RemoteMarketer](https://remotemarketer.com/)**.
 
-Every record is aggregated directly from verified official employer Applicant Tracking System (ATS) feeds (**Greenhouse, Ashby, Lever, Workable, Recruitee, SmartRecruiters, Personio, Teamtailor, Rippling, and Pinpoint**) — never self-reported surveys, scraped aggregators, or synthetic FX conversions.
+Every record is aggregated directly from verified official employer Applicant Tracking System (ATS) feeds (**Greenhouse, Ashby, Lever, Lever EU, Workable, Recruitee, SmartRecruiters, Personio, Teamtailor, Rippling, and Pinpoint**) — never self-reported surveys, scraped aggregators, or synthetic FX conversions.
 
 ## Live Market Snapshot
 
@@ -61,16 +61,16 @@ Every record is aggregated directly from verified official employer Applicant Tr
 ### Top-Paying Remote Marketing Titles (USD Median)
 | Job Title | Open Roles | Verified Bands | Median Base Range | Midpoint |
 | --- | ---: | ---: | --- | ---: |
-| [undefined](https://remotemarketer.com/salaries/director-of-product-marketing) | 8 | 4 | $186,450 – $261,500 | $225,925 |
-| [undefined](https://remotemarketer.com/salaries/head-of-growth) | 12 | 5 | $185,000 – $256,000 | $220,500 |
-| [undefined](https://remotemarketer.com/salaries/vp-head-of-marketing) | 47 | 12 | $200,000 – $237,000 | $215,000 |
-| [undefined](https://remotemarketer.com/salaries/senior-product-marketing-manager) | 62 | 35 | $173,250 – $225,250 | $200,750 |
-| [undefined](https://remotemarketer.com/salaries/technical-marketing-manager) | 6 | 4 | $150,829 – $222,200 | $186,122 |
-| [undefined](https://remotemarketer.com/salaries/director-of-marketing) | 89 | 40 | $163,000 – $190,000 | $177,500 |
-| [undefined](https://remotemarketer.com/salaries/growth-marketing-manager) | 37 | 15 | $155,000 – $200,000 | $176,000 |
-| [undefined](https://remotemarketer.com/salaries/product-marketing-manager) | 104 | 60 | $154,500 – $205,000 | $175,502 |
+| [Director of Product Marketing](https://remotemarketer.com/salaries/director-of-product-marketing) | 8 | 4 | $186,450 – $261,500 | $225,925 |
+| [Head of Growth Marketing](https://remotemarketer.com/salaries/head-of-growth) | 12 | 5 | $185,000 – $256,000 | $220,500 |
+| [VP & Head of Marketing](https://remotemarketer.com/salaries/vp-head-of-marketing) | 47 | 12 | $200,000 – $237,000 | $215,000 |
+| [Senior Product Marketing Manager](https://remotemarketer.com/salaries/senior-product-marketing-manager) | 62 | 35 | $173,250 – $225,250 | $200,750 |
+| [Technical & Developer Marketing Manager](https://remotemarketer.com/salaries/technical-marketing-manager) | 6 | 4 | $150,829 – $222,200 | $186,122 |
+| [Director of Marketing](https://remotemarketer.com/salaries/director-of-marketing) | 89 | 40 | $163,000 – $190,000 | $177,500 |
+| [Growth Marketing Manager](https://remotemarketer.com/salaries/growth-marketing-manager) | 37 | 15 | $155,000 – $200,000 | $176,000 |
+| [Product Marketing Manager](https://remotemarketer.com/salaries/product-marketing-manager) | 104 | 60 | $154,500 – $205,000 | $175,502 |
 ### MarTech Stack Salary Premium Index (USD Median)
-| Platform / Tool | Active Roles | USD Bands | Median Midpoint | vs. Market Median |
+| Platform / Tool | Active Roles | USD Bands | Median Midpoint | vs. Hands-on Baseline |
 | --- | ---: | ---: | ---: | ---: |
 | [Snowflake](https://remotemarketer.com/tools/snowflake) | 5 | 3 | $155,400 | +16.8% |
 | [SQL](https://remotemarketer.com/tools/sql) | 16 | 8 | $152,588 | +14.7% |
@@ -90,7 +90,8 @@ Every record is aggregated directly from verified official employer Applicant Tr
 | `data/salaries.json` | Full structured JSON salary benchmark snapshot including employer counts and regional currency breakdowns | https://remotemarketer.com/api/salaries |
 | `data/martech_salary_premium.csv` | Live & 180-day verified USD base salary medians per marketing tool (`HubSpot`, `Salesforce`, `Marketo`, `Figma`, `SQL`, `Google Analytics`, etc.) vs. overall remote marketing median | https://remotemarketer.com/api/tools/salary-premium.csv |
 | `data/martech_salary_premium.json` | Structured JSON for the MarTech Stack Salary Premium Index | https://remotemarketer.com/api/tools/salary-premium |
-| `data/hiring_index_2026_12.csv` | Monthly Remote Marketing Hiring Index breakdown by specialty, seniority, country, and MarTech stack | https://remotemarketer.com/api/reports/2026-12.csv |
+| `data/hiring_index_2027_01.csv` | January 2027 Remote Marketing Hiring Index breakdown by specialty, seniority, country, and MarTech stack | https://remotemarketer.com/api/reports/2027-01.csv |
+| `data/hiring_index_2026_12.csv` | December 2026 Remote Marketing Hiring Index archive snapshot | https://remotemarketer.com/api/reports/2026-12.csv |
 | `data/reports_index.json` | Index of all published monthly Remote Marketing Hiring Index reports | https://remotemarketer.com/api/reports |
 | `datapackage.json` | Frictionless Data Package schema descriptor | — |
 
@@ -137,7 +138,7 @@ RemoteMarketer exposes a free, public, read-only **Model Context Protocol (MCP)*
 
 ## Methodology & Data Integrity
 
-1. **Official Employer ATS Sources Only:** Data is ingested directly from employer-hosted ATS APIs (`Greenhouse`, `Ashby`, `Lever`, `Workable`, `Recruitee`, `SmartRecruiters`, `Personio`, `Teamtailor`, `Rippling`, `Pinpoint`).
+1. **Official Employer ATS Sources Only:** Data is ingested directly from employer-hosted ATS APIs (`Greenhouse`, `Ashby`, `Lever`, `Lever EU`, `Workable`, `Recruitee`, `SmartRecruiters`, `Personio`, `Teamtailor`, `Rippling`, `Pinpoint`).
 2. **Strict Native Currencies:** `USD`, `EUR`, `GBP`, `CAD`, and `SEK` salary bands are kept strictly in their employer-stated native currency — never converted across currencies using synthetic exchange rates.
 3. **180-Day Historical Pooling:** Title-level, regional, and MarTech salary distributions pool active openings with verified salary bands posted within the trailing 180 days to prevent small-sample volatility.
 4. **Anonymized & Aggregated:** This dataset contains only aggregated market benchmarks and public employer-level statistics; no candidate or personal data is included.

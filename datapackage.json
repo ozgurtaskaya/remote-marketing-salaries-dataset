@@ -44,6 +44,14 @@
       "description": "Employer-disclosed USD base salary medians and premium deltas by marketing tool."
     },
     {
+      "name": "hiring_index_2027_01",
+      "path": "data/hiring_index_2027_01.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Monthly Remote Marketing Hiring Index breakdown for January 2027."
+    },
+    {
       "name": "hiring_index_2026_12",
       "path": "data/hiring_index_2026_12.csv",
       "profile": "tabular-data-resource",

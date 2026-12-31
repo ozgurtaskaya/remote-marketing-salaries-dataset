@@ -29,6 +29,10 @@
       "description": "USD remote marketing salary medians and market-median deltas by MarTech tool"
     },
     {
+      "path": "data/hiring_index_2027_01.csv",
+      "description": "January 2027 Remote Marketing Hiring Index breakdown by specialty, seniority, country, and tool"
+    },
+    {
       "path": "data/hiring_index_2026_12.csv",
       "description": "December 2026 Remote Marketing Hiring Index breakdown by specialty, seniority, country, and tool"
     }
